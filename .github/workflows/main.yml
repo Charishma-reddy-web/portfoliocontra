@@ -45,8 +45,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-
-        packages:
-  - '.'
-allowBuilds:
+        
   esbuild: true
