@@ -1,0 +1,1 @@
+Place brand-board images here (e.g. lumora-board.png, aurelle-board.png, kryptora-board.png, maison-elan-board.png, nexora-board.png) and set each project's `boardImageUrl` in `src/data/portfolio.ts` (e.g. "/media/lumora-board.png"), OR upload images directly in the browser via the "Studio Editor" / "Upload Brand Board" button.
